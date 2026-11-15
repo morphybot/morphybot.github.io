@@ -236,8 +236,9 @@
 <p>You can rename, add or remove any type afterwards, so start with whichever is closer.</p></li>
 <li><code>/tickets staff-add</code> lets your staff roles see and handle tickets.</li>
 <li><code>/tickets settings</code> sets where ticket channels open, where transcripts go, and whether quiet tickets auto-close.</li>
-<li><code>/tickets panel</code> posts the ticket panel in your support channel.</li>
+<li><code>/tickets panel</code> posts the ticket panel in your support channel. Add <code>image:</code> to put a picture in the panel (PNG, JPG, GIF or WEBP, and an animated GIF stays animated); <code>remove_image:True</code> takes it off.</li>
 </ol>
+<p>A server can post up to 5 ticket panels. <code>/tickets panel name:Shop channel:#shop types:Shop, Donations</code> posts a second panel that offers only those ticket types, with its own title, text and picture. Run it again with the same name to post it again with your changes, and <code>/tickets panel-remove name:Shop</code> takes it down. <code>/tickets list</code> shows every panel.</p>
 <p>On the dashboard, the Tickets page has all of these settings and can post or update the panel.</p>
 <p><strong>How it works:</strong></p>
 <ul>
